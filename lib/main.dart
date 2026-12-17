@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Pertemuan 06: Hardware & Testing',
+      title: 'Pertemuan 06: Hardware & Testing percobaan push pertama',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
@@ -22,6 +22,7 @@ class MyApp extends StatelessWidget {
         ),
       ),
       home: const HomePage(),
+      
     );
   }
 }
